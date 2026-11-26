@@ -1,0 +1,19 @@
+Catalog:
+  #1 [Book by Cormen et al.] Introduction to Algorithms (available)
+  #2 [Book by Robert C. Martin] Clean Code (available)
+  #3 [Magazine issue 42] Wired (available)
+  #4 [DVD] The Imitation Game (available)
+
+Amin borrowed "Introduction to Algorithms" for 21 days
+Amin borrowed "The Imitation Game" for 3 days
+Error: Introduction to Algorithms is already borrowed
+Error: No item with id 99
+Amin returned "The Imitation Game" after 5 days, late fee: $2
+Amin returned "Introduction to Algorithms" after 10 days, late fee: $0
+Error: Sara did not borrow item 2
+
+Catalog:
+  #1 [Book by Cormen et al.] Introduction to Algorithms (available)
+  #2 [Book by Robert C. Martin] Clean Code (available)
+  #3 [Magazine issue 42] Wired (available)
+  #4 [DVD] The Imitation Game (available)
